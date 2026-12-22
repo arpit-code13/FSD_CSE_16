@@ -1,0 +1,20 @@
+# Render Blueprint for the backend (New + > Blueprint). Secrets are entered in the Render dashboard.
+services:
+  - type: web
+    name: peoplepulse-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
