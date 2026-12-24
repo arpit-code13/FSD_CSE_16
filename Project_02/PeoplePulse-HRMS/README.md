@@ -1,3 +1,43 @@
+# 🚀 Project 02 – PeoplePulse HRMS
+
+A Human Resource Management System (HRMS) designed to manage employee records, HR operations, and administrative activities.
+
+## 📌 Project Information
+
+| Field | Details |
+|---|---|
+| **Project Name** | PeoplePulse HRMS |
+| **Project Number** | Project 02 |
+| **Developed By** | Arpit Maurya |
+| **Roll Number** | 2500320100288 |
+| **Class** | CSE-16 |
+| **Technology** | MERN Stack |
+
+## 🌐 Live Project Links
+
+| Component | Link |
+|---|---|
+| **Frontend (Vercel)** | [Open Live Project](https://peoplepulse-hrms-jade.vercel.app/) |
+| **Backend API (Render)** | [Open Backend API](https://peoplepulse-hrms-api.onrender.com) |
+
+## 🔐 Demo HR Admin Login
+
+Use the following credentials to explore the HR Admin dashboard:
+
+| Field | Credentials |
+|---|---|
+| **Email / Username** | Use the configured demo admin email |
+| **Password** | `arpit@123` |
+
+**Note:** You can also create a new account if you want to explore the application with a separate account.
+
+## 👨‍💻 About the Project
+
+PeoplePulse HRMS is a web-based application developed to simplify HR management activities through a user-friendly interface and backend API integration.
+
+---
+**Developed by Arpit Maurya | CSE-16 | Project 02**
+
 # PeoplePulse HRMS
 **Smarter People Management. Simplified Workflows.**
 
